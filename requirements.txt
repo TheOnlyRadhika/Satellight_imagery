@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+xgboost
+torch
+torchvision
+opencv-python
+pillow
+matplotlib
+seaborn
+requests
+tqdm
+grad-cam
+lightgbm
